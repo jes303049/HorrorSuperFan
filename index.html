@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Clone Leadership</title>
+    <link
+      rel="shortcut icon"
+      type="image/png"
+      href="images/webv.png"
+    />
+  </head>
+  <body>
+    <div class="top-row">
+      <img src="" id="theater-gif" class="theater-gif" alt="" />
+    </div>
+
+    <div class="reset-row">
+      <img
+        src="images/real_reset.png"
+        class="reset-button"
+        alt="Reset"
+        onclick="resetAll()"
+      />
+    </div>
+
+    <div class="bottom-row" id="bottom-row">
+      <div class="square">
+        <img
+          src="images/artclear.png"
+          id="wojak"
+          onclick="changeTerrifier()"
+          alt="Art the Clown"
+        />
+      </div>
+
+      <div class="square">
+        <img
+          src="images/michaelclear.png"
+          id="nojak"
+          onclick="changeMichael()"
+          alt="Michael Myers"
+        />
+      </div>
+
+      <div class="square">
+        <img
+          src="images/ghostclear.png"
+          id="mojak"
+          onclick="changeGhostface()"
+          alt="Ghostface"
+        />
+      </div>
+    </div>
+
+    <div id="character-info" class="character-info">
+      <h1 id="character-name"></h1>
+      <p id="character-description"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
